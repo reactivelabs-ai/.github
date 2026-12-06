@@ -1,3 +1,8 @@
 ![Reactive Labs](banner-2026-12-06-v2.png)
 
-Building environments for professional work.
+Reactive Labs is an organization dedicated to building open-source environments for professional work, covering:
+
+* **Robotics:** controllers for simulated factory arms
+* **Finance:** deal models, decks and ERP bookkeeping
+* **Science:** instrument data and compute pipelines
+* **Operations:** planning, databases and incident response

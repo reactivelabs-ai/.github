@@ -1,4 +1,4 @@
-![Reactive Labs](banner-2026-12-06-v2.png)
+![Reactive Labs AI: RL environments for robotics, finance, science and operations](banner-2026-12-06-v2.png)
 
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:
 

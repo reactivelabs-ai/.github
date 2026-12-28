@@ -1,8 +1,22 @@
-![Reactive Labs AI: RL environments for robotics, finance, science and operations](banner-2026-12-14.png)
+![Reactive Labs: Open environments for professional work](banner-2026-12-28.png)
 
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:
 
-* **Robotics:** controllers for simulated factory arms
-* **Finance:** deal models, decks and ERP bookkeeping
-* **Science:** instrument data and compute pipelines
-* **Operations:** planning, databases and incident response
+* **Robotics:** robot control, manipulation, calibration, and simulation in MuJoCo and ROS
+* **Security:** threat hunting, incident response, binary analysis, and secure code fixes
+* **Finance:** deal models, financial decks, and ERP bookkeeping
+* **Science:** bioinformatics, clinical trials, instrument data, and compute pipelines
+* **Operations:** enterprise databases, logistics, pricing, planning, and service desks
+* **Formal Verification:** Lean, Dafny, C, and Verilog proofs checked by formal kernels
+* **Healthcare:** clinic scheduling, billing, and medical records
+* **Engineering:** construction, industrial plant systems, and PCB design
+* **Evaluation:** auditing, repairing, and writing deterministic graders
+* **Legal:** contracts, credit agreements, and commercial leases
+* **Media & 3D:** game engines, 3D production in Blender, and media pipelines
+
+### Quickstart
+
+```bash
+uv tool install harbor
+harbor run -d reactive-labs/factory-robotics
+```

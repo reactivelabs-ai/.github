@@ -1,4 +1,4 @@
-![Reactive Labs: Open environments for professional work](banner-2026-12-28.png)
+![Reactive Labs: Open environments for professional work](banner-2026-12-29.png)
 
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:
 

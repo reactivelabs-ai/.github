@@ -21,4 +21,4 @@ To get started, you can try running the `factory-robotics` dataset:
 uv tool install harbor
 harbor run -d reactive-labs/factory-robotics
 ```
-For the full list, see the collections of datasets below.
+For the full list, see the collections on [Hugging Face](https://huggingface.co/reactive-labs) or [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs).

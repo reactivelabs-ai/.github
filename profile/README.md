@@ -1,6 +1,6 @@
 ![Reactive Labs: Open environments for professional work](banner-2026-12-29c.png)
 
-<p align="center"><a href="https://x.com/reactivelabs_ai"><img src="https://img.shields.io/badge/@reactivelabs__ai-16181D?style=for-the-badge&logo=x&logoColor=white" alt="X @reactivelabs_ai"></a>&nbsp;&nbsp;<a href="https://huggingface.co/reactive-labs"><img src="badge-hf.svg" alt="Hugging Face reactive-labs"></a></p>
+<p align="center"><a href="https://x.com/reactivelabs_ai"><img src="https://img.shields.io/badge/reactivelabs__ai-16181D?style=for-the-badge&logo=x&logoColor=white" alt="X reactivelabs_ai"></a>&nbsp;&nbsp;<a href="https://huggingface.co/reactive-labs"><img src="badge-hf.svg" alt="Hugging Face reactive-labs"></a></p>
 
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:
 

@@ -14,6 +14,8 @@
 * **Legal:** contracts, credit agreements, and commercial leases
 * **Media & 3D:** game engines, 3D production in Blender, and media pipelines
 
+For maximum fidelity, the environments are grounded in real-world software and toolchains, such as MuJoCo, Blender, SolidCraft, Beancount, Lean 4, Open Policy Agent, and Verilator.
+
 ### Quickstart
 
 To get started, you can try running the `factory-robotics` dataset:

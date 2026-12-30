@@ -4,8 +4,6 @@
   <a href="https://x.com/reactivelabs_ai"><img src="https://img.shields.io/badge/@reactivelabs__ai-16181D?style=for-the-badge&logo=x&logoColor=white" alt="X @reactivelabs_ai"></a>
   &nbsp;
   <a href="https://huggingface.co/reactive-labs"><img src="https://img.shields.io/badge/reactive--labs-16181D?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face reactive-labs"></a>
-  &nbsp;
-  <a href="https://hub.harborframework.com/orgs/reactive-labs"><img src="https://img.shields.io/badge/Harbor_Hub-16181D?style=for-the-badge&logo=harbor&logoColor=FF5A1F" alt="Harbor Hub"></a>
 </p>
 
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:

@@ -1,6 +1,12 @@
 ![Reactive Labs: Open environments for professional work](banner-2026-12-29c.png)
 
-[![X](https://img.shields.io/badge/X-@reactivelabs__ai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/reactivelabs_ai) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-reactive--labs-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/reactive-labs) [![Harbor](https://img.shields.io/badge/Harbor-reactive--labs-FF5A1F?style=for-the-badge)](https://hub.harborframework.com/orgs/reactive-labs)
+<p align="center">
+  <a href="https://x.com/reactivelabs_ai"><img src="https://img.shields.io/badge/@reactivelabs__ai-16181D?style=for-the-badge&logo=x&logoColor=white" alt="X @reactivelabs_ai"></a>
+  &nbsp;
+  <a href="https://huggingface.co/reactive-labs"><img src="https://img.shields.io/badge/reactive--labs-16181D?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face reactive-labs"></a>
+  &nbsp;
+  <a href="https://hub.harborframework.com/orgs/reactive-labs"><img src="https://img.shields.io/badge/Harbor_Hub-16181D?style=for-the-badge&logo=harbor&logoColor=FF5A1F" alt="Harbor Hub"></a>
+</p>
 
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:
 

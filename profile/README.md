@@ -1,5 +1,7 @@
 ![Reactive Labs: Open environments for professional work](banner-2026-12-29c.png)
 
+[![X](https://img.shields.io/badge/X-@reactivelabs__ai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/reactivelabs_ai) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-reactive--labs-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/reactive-labs) [![Harbor](https://img.shields.io/badge/Harbor-reactive--labs-FF5A1F?style=for-the-badge)](https://hub.harborframework.com/orgs/reactive-labs)
+
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:
 
 * **Robotics:** robot control, manipulation, calibration, and simulation in MuJoCo and ROS

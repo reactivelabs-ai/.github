@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://x.com/reactivelabs_ai"><img src="https://img.shields.io/badge/@reactivelabs__ai-16181D?style=for-the-badge&logo=x&logoColor=white" alt="X @reactivelabs_ai"></a>
   &nbsp;
-  <a href="https://huggingface.co/reactive-labs"><img src="https://img.shields.io/badge/reactive--labs-16181D?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face reactive-labs"></a>
+  <a href="https://huggingface.co/reactive-labs"><img src="badge-hf.svg" alt="Hugging Face reactive-labs"></a>
 </p>
 
 **Reactive Labs** is an organization dedicated to building open-source environments for professional work, covering:

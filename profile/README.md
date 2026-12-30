@@ -16,7 +16,7 @@
 
 For maximum fidelity, the environments are grounded in real-world software and toolchains, such as MuJoCo, Blender, SolidCraft, LibreOffice, Beancount, Lean 4, Open Policy Agent, and Verilator.
 
-![Reactive Labs environment examples](panel-2026-12-30.png)
+![Reactive Labs environment examples](panel-1x4-2026-12-30.png)
 
 ### Quickstart
 

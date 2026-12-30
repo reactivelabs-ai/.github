@@ -25,4 +25,4 @@ harbor run -d reactive-labs/factory-robotics
 ```
 For the full list, see the collections on [Hugging Face](https://huggingface.co/reactive-labs) or [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs).
 
-![Reactive Labs environment examples](panel-1x4-2026-12-30.png)
+![Reactive Labs environment examples](panel-1x4-v2-2026-12-30.png)

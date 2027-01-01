@@ -1,6 +1,6 @@
 ![Reactive Labs: Open environments for professional work](banner-2026-12-29c.png)
 
-<p align="center"><a href="https://x.com/reactivelabs_ai"><img src="https://img.shields.io/badge/reactivelabs__ai-16181D?style=for-the-badge&logo=x&logoColor=white" alt="X reactivelabs_ai"></a>&nbsp;&nbsp;<a href="https://huggingface.co/reactive-labs"><img src="badge-hf.svg" alt="Hugging Face reactive-labs"></a></p>
+<p align="center"><a href="https://reactivelabs-ai.github.io/"><img src="badge-website.svg" alt="Website"></a>&nbsp;&nbsp;<a href="https://huggingface.co/reactive-labs"><img src="badge-hf.svg" alt="Hugging Face"></a>&nbsp;&nbsp;<a href="https://x.com/reactivelabs_ai"><img src="badge-follow.svg" alt="Follow on X"></a></p>
 
 **Reactive Labs** builds open-source RL environments for professional work. The catalog includes 95+ Apache-2.0 datasets (6,400+ tasks) in Harbor and OpenEnv formats across 11 domains:
 

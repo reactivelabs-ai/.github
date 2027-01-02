@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://reactivelabs-ai.github.io/"><img src="badge-website.svg" alt="Website"></a>&nbsp;&nbsp;<a href="https://huggingface.co/reactive-labs"><img src="badge-hf.svg" alt="Hugging Face"></a>&nbsp;&nbsp;<a href="https://x.com/reactivelabs_ai"><img src="badge-follow.svg" alt="Follow on X"></a></p>
 
-**Reactive Labs** builds open-source environments for professional work across 13 domains:
+**Reactive Labs** is an organization dedicated to building open environments for professional work spanning:
 
 * **Robotics:** robot control, manipulation, calibration, and simulation in MuJoCo and ROS
 * **Security:** threat hunting, incident response, binary analysis, and secure code fixes

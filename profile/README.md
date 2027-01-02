@@ -18,7 +18,7 @@
 * **Legal:** contracts, credit agreements, and commercial leases
 * **Media & 3D:** game engines, 3D production in Blender, and media pipelines
 
-Every environment is grounded in real open-source software and toolchains rather than synthetic mocks, including PyTorch, Triton, vLLM, SGLang, MuJoCo, ROS, Blender, SolidCraft, KiCad, Verilator, OpenFOAM, CalculiX, PDAL, GDAL, Lean 4, Dafny, Beancount, LibreOffice, Odoo, DuckDB, PostgreSQL, Open Policy Agent, Ghidra, Semgrep, Trivy, HAPI FHIR, RDKit, and QuantLib.
+Every environment is grounded in real open-source software and toolchains, including PyTorch, Triton, vLLM, SGLang, MuJoCo, ROS, Blender, SolidCraft, KiCad, Verilator, OpenFOAM, CalculiX, PDAL, GDAL, Lean 4, Dafny, Beancount, LibreOffice, Odoo, DuckDB, PostgreSQL, Open Policy Agent, Ghidra, Semgrep, Trivy, HAPI FHIR, RDKit, and QuantLib.
 
 ### Quickstart
 

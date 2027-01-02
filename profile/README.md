@@ -28,6 +28,6 @@ uv tool install harbor
 harbor run -d reactive-labs/factory-robotics
 ```
 
-Browse the full catalog on [reactivelabs-ai.github.io](https://reactivelabs-ai.github.io/), explore domain collections on [Hugging Face](https://huggingface.co/reactive-labs), or discover datasets on [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs). All environments are released under the Apache 2.0 license.
+All environments are released under the Apache 2.0 license.
 
 ![Reactive Labs environment examples](panel-1x4-v2-2026-12-30.png)

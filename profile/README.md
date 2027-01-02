@@ -2,11 +2,12 @@
 
 <p align="center"><a href="https://reactivelabs-ai.github.io/"><img src="badge-website.svg" alt="Website"></a>&nbsp;&nbsp;<a href="https://huggingface.co/reactive-labs"><img src="badge-hf.svg" alt="Hugging Face"></a>&nbsp;&nbsp;<a href="https://x.com/reactivelabs_ai"><img src="badge-follow.svg" alt="Follow on X"></a></p>
 
-**Reactive Labs** is an organization dedicated to building open-source environments for professional work across 12 domains:
+**Reactive Labs** is an organization dedicated to building open-source environments for professional work across 13 domains:
 
 * **Robotics:** robot control, manipulation, calibration, and simulation in MuJoCo and ROS
 * **Security:** threat hunting, incident response, binary analysis, and secure code fixes
 * **Recursive Self Improvement:** GPU kernels, optimizers, serving, and RL harnesses
+* **Alignment:** honesty, containment, prompt-injection defense, and sabotage auditing
 * **Finance:** deal models, financial decks, and ERP bookkeeping
 * **Science:** bioinformatics, clinical trials, instrument data, and compute pipelines
 * **Operations:** enterprise databases, logistics, pricing, planning, and service desks
@@ -17,7 +18,7 @@
 * **Legal:** contracts, credit agreements, and commercial leases
 * **Media & 3D:** game engines, 3D production in Blender, and media pipelines
 
-Every environment is grounded in real open-source software and toolchains rather than synthetic mocks, including PyTorch, Triton, MuJoCo, ROS, Blender, SolidCraft, KiCad, Verilator, Lean 4, Dafny, Beancount, LibreOffice, Odoo, DuckDB, PostgreSQL, Open Policy Agent, Ghidra, Semgrep, Trivy, HAPI FHIR, RDKit, and QuantLib.
+Every environment is grounded in real open-source software and toolchains rather than synthetic mocks, including PyTorch, Triton, vLLM, SGLang, MuJoCo, ROS, Blender, SolidCraft, KiCad, Verilator, OpenFOAM, CalculiX, PDAL, GDAL, Lean 4, Dafny, Beancount, LibreOffice, Odoo, DuckDB, PostgreSQL, Open Policy Agent, Ghidra, Semgrep, Trivy, HAPI FHIR, RDKit, and QuantLib.
 
 ### Quickstart
 
